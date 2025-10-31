@@ -1,0 +1,29 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #daf8ec;
+  margin: 0;
+}
+
+.carousel {
+  width: 800px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.slides {
+  display: flex;
+  width: 2400px; /* 3 images * 800px */
+  transition: transform 0.6s ease-in-out;
+}
+
+.slides img {
+  width: 800px;
+  height: 400px;
+  object-fit: cover;
+  cursor: pointer;
+}
